@@ -7,8 +7,8 @@ see where it has been.
 
 We used it until it was replaced by a web version - first as
 [microservices](https://github.com/yusifbagiyev/Inventory-Management-Microservices), then rewritten as
-the [modular monolith](https://github.com/yusifbagiyev/Inventory-Management-Modular-Monolith) we use
-now.
+the modular monolith we use now (private repository, screenshots on
+[baghi.dev](https://baghi.dev/en/#projects)).
 
 Before publishing I took the server address, password and encryption key out of the code; they are
 read from `App.config` now.
