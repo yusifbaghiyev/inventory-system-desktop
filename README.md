@@ -6,7 +6,7 @@ department, and every time a device moves to another department or person it is 
 see where it has been.
 
 We used it until it was replaced by a web version - first as
-[microservices](https://github.com/yusifbagiyev/Inventory-Management-Microservices), then rewritten as
+[microservices](https://github.com/yusifbaghiyev/Inventory-Management-Microservices), then rewritten as
 the modular monolith we use now (private repository, screenshots on
 [baghi.dev](https://baghi.dev/en/#projects)).
 
